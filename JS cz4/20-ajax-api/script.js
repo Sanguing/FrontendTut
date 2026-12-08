@@ -16,25 +16,25 @@ btn.addEventListener('click', () => {
 		.then((res) => res.json())
 		.then((data) => img.setAttribute('src', data.message))
 		.catch((err) => console.log(err));
-}) +
-	// STATUSY
+});
+// STATUSY
 
-	// 400 - błąd: http.cat -> lista
+// 400 - błąd: http.cat -> lista
 
-	// AJAX (Async JS and XML) / JSON: XML - przestarzałe - zezwala na wysyłanie i pobieranie danych bez konieczności przeładowania strony.
-	// JSON - repreazentacja TYLKO danych (musi być "")
+// AJAX (Async JS and XML) / JSON: XML - przestarzałe - zezwala na wysyłanie i pobieranie danych bez konieczności przeładowania strony.
+// JSON - repreazentacja TYLKO danych (musi być "")
 
-	// ASYNC / SYNC
-	// JS - język jednowątkowy (krok po kroku)
-	// SYNC - może blokować działanie / renderowanie strony
-	btn.addEventListener('click', () => {
-		console.log('wykonuję się pierwszy!');
-		const p = document.createElement('p');
-		alert('stworzyłem paragraf!');
-		p.textContent = 'test';
-		document.body.append(p);
-		console.log('koniec');
-	});
+// ASYNC / SYNC
+// JS - język jednowątkowy (krok po kroku)
+// SYNC - może blokować działanie / renderowanie strony
+btn.addEventListener('click', () => {
+	console.log('wykonuję się pierwszy!');
+	const p = document.createElement('p');
+	alert('stworzyłem paragraf!');
+	p.textContent = 'test';
+	document.body.append(p);
+	console.log('koniec');
+});
 
 // p sie doda po potwierzeniu elementu
 
@@ -182,8 +182,7 @@ axios.get(API_URL).then((res) => {
 async function showImage() {
 	const response = await axios.get(API_URL);
 	console.log(response);
-    three.setAttribute('src', response.data.message);
+	three.setAttribute('src', response.data.message);
 }
 
-
-showImage()
+showImage();

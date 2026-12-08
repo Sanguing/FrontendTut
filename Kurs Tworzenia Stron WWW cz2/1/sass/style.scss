@@ -28,7 +28,7 @@ body {
 }
 
 @mixin size($mixin-height, $mixin-width) {
-	width: $mixin-width;
+ 	width: $mixin-width;
 	height: $mixin-height;
 }
 
